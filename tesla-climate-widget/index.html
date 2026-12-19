@@ -117,12 +117,12 @@
     <input id="base" placeholder="https://your-proxy.example.com" autocomplete="off">
     <label for="vin">Vehicle VIN (or ID)</label>
     <input id="vin" placeholder="5YJ3E1EA..." autocomplete="off">
-    <label for="token">Access token</label>
-    <input id="token" type="password" placeholder="Bearer token" autocomplete="off">
+    <label for="token">Passcode</label>
+    <input id="token" type="password" placeholder="The WIDGET_PASSCODE you set on the server" autocomplete="off">
     <div class="row" style="margin-top:12px"><input type="checkbox" id="wake"><span>Wake vehicle before sending</span></div>
     <small>Leave the URL blank to stay in demo mode (nothing is sent). Settings are saved only in this browser.
-    Tesla's Fleet API can't be called directly from a web page (no CORS, and modern vehicles need signed commands),
-    so point this at a small server or the <code>tesla-http-proxy</code> that forwards <code>/api/1/vehicles/{vin}/command/...</code>.</small>
+    A web page can't call Tesla directly (no CORS, and newer cars need signed commands), so point this at your own
+    gateway: see <code>proxy/README.md</code> in this folder.</small>
     <button id="save" style="margin-top:12px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:#1f1f25;color:var(--text);cursor:pointer">Save</button>
   </details>
 </main>
